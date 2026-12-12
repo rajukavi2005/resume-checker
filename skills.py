@@ -112,6 +112,7 @@ SKILLS: list[str] = [
     "gitlab ci",
     "ci/cd",
     "linux",
+    "command line",
     "git",
     "github",
     "gitlab",

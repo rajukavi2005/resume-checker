@@ -235,6 +235,24 @@ def test_write_feedback_rejects_rewrites_adding_numbers_not_in_before():
         assert fb["rewrites"] == []
 
 
+def test_write_feedback_rejects_unsupported_linux_command_line_claim():
+    """Mentioning Linux alone does not support a command-line proficiency claim."""
+    resume = "Managed source code with Git and deployed on a Linux VM."
+    payload = {
+        "issues": ["Clarify Linux experience", "Add projects", "Tailor summary"],
+        "summary": "The resume has relevant backend experience.",
+        "rewrites": [
+            {
+                "before": resume,
+                "after": "Managed source code with Git and deployed on a Linux VM using Linux command line.",
+            },
+        ],
+    }
+    with patch("llm._generate_json", return_value=payload):
+        fb = write_feedback(resume, "Linux command line role", [])
+        assert fb["rewrites"] == []
+
+
 def test_write_feedback_accepts_safe_rewrite():
     """Rewrites that only clarify existing content should be accepted."""
     resume = "Built REST APIs using Python and FastAPI."
