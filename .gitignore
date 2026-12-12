@@ -1,0 +1,22 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables & secrets
+.env
+.streamlit/secrets.toml
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Uploaded or local resume/JD documents
+*.pdf
+*.docx
+
+# OS / Editor
+.DS_Store
+Thumbs.db

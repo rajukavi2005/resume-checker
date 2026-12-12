@@ -1,0 +1,27 @@
+{
+  "JD1": {
+    "title": "Junior Python Backend Developer",
+    "split": "tuning",
+    "text": "Junior Python Backend Developer\n\nAbout the Role:\nWe are hiring a fresher backend developer to build and maintain internal web services and APIs.\n\nRequired:\n- Strong programming fundamentals in Python\n- Experience building REST APIs using FastAPI or Django\n- Working knowledge of SQL and PostgreSQL\n- Familiarity with Git version control and Linux command line\n- Writing unit tests with pytest\n\nPreferred:\n- Exposure to Docker containers\n- Basic understanding of Redis caching\n- Experience with CI/CD pipelines such as GitHub Actions\n- Knowledge of AWS fundamentals"
+  },
+  "JD2": {
+    "title": "Entry-Level Data Analyst",
+    "split": "tuning",
+    "text": "Entry-Level Data Analyst\n\nResponsibilities:\nClean, analyze, and visualize product and operations datasets to support business decisions.\n\nRequired:\n- Proficiency in SQL for querying relational databases\n- Strong Excel skills including pivot tables and formulas\n- Data manipulation in Python using Pandas and NumPy\n- Building dashboards in Power BI or Tableau\n- Solid grasp of statistics and data visualization\n\nPreferred:\n- Experience with A/B testing\n- Familiarity with Matplotlib or Seaborn\n- Basic knowledge of BigQuery or Snowflake\n- Git for tracking analysis scripts"
+  },
+  "JD3": {
+    "title": "Junior Frontend Developer",
+    "split": "held_out",
+    "text": "Junior Frontend Developer\n\nRequired:\n- Proficiency in JavaScript, TypeScript, HTML, and CSS\n- Hands-on project experience with React and Next.js\n- Styling responsive interfaces with Tailwind CSS\n- Integrating frontend apps with REST APIs\n- Using Git and GitHub for collaborative development\n\nPreferred:\n- Component testing with Jest or Cypress\n- Translating wireframes from Figma into code\n- Familiarity with GraphQL"
+  },
+  "JD4": {
+    "title": "Junior Cloud & DevOps Engineer",
+    "split": "held_out",
+    "text": "Junior Cloud & DevOps Engineer\n\nRequired:\n- Hands-on experience with Linux administration and Bash scripting\n- Containerizing applications with Docker\n- Version control using Git and CI/CD automation with GitHub Actions or Jenkins\n- Foundational cloud knowledge on AWS\n- Understanding of networking basics such as HTTP and DNS\n\nPreferred:\n- Exposure to Kubernetes\n- Infrastructure as Code with Terraform\n- Monitoring with Prometheus and Grafana\n- Python scripting for automation"
+  },
+  "JD5": {
+    "title": "Full-Stack Software Engineer (Fresher)",
+    "split": "held_out",
+    "text": "Full-Stack Software Engineer (Fresher)\n\nRequired:\n- Backend development with Node.js and Express or Python and FastAPI\n- Frontend development with React, JavaScript, HTML, and CSS\n- Relational database design with PostgreSQL or MySQL and SQL\n- Building and consuming REST APIs\n- Version control with Git\n\nPreferred:\n- TypeScript experience\n- Containerization using Docker\n- Automated testing with pytest or Jest\n- Exposure to MongoDB or Redis"
+  }
+}

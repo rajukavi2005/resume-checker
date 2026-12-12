@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="See what your resume is missing for a job. Upload your resume, paste a job description, and get a match score, missing skills, and rewrite tips.">
+  <title>Resume + Job Match Analyzer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23F7F8FA' width='100' height='100' rx='2'/><path d='M20 30h60M20 45h40M20 60h50M20 75h30' stroke='%23172033' stroke-width='6' stroke-linecap='round'/><path d='M20 30h60' stroke='%23FFE45C' stroke-width='10' stroke-linecap='round' opacity='0.4'/></svg>">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#" class="logo" aria-label="Resume + Job Match Analyzer home">
+        <span class="logo-text">Resume + Job Match Analyzer</span>
+      </a>
+      <nav class="nav-desktop" aria-label="Main navigation">
+        <a href="#how-it-works">How it works</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <button class="cta cta-header" id="header-cta" disabled>App URL not configured</button>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+        <span class="hamburger"></span>
+      </button>
+    </div>
+    <nav class="nav-mobile" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="#how-it-works">How it works</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#faq">FAQ</a>
+      <button class="cta cta-mobile" id="mobile-cta" disabled>App URL not configured</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <h1 id="hero-title">See what your resume is missing for this job.</h1>
+          <p class="hero-text">Add your resume and the job description. Get a match score, the skills you&rsquo;re missing, and tips to rewrite weak lines.</p>
+          <button class="cta cta-hero" id="hero-cta" disabled>App URL not configured</button>
+        </div>
+        <div class="hero-demo" aria-label="Interactive demo showing resume match for two sample jobs">
+          <div class="resume-sheet" role="img" aria-label="Sample resume sheet showing skills and match results">
+            <div class="resume-header">
+              <span class="resume-name">Sample candidate</span>
+              <span class="resume-score" aria-live="polite" aria-atomic="true" id="demo-score">Sample score <span class="score-value">50</span></span>
+            </div>
+            <ul class="skills-list" id="skills-list" role="list">
+              <li class="skill" data-skill="Python">Python</li>
+              <li class="skill" data-skill="HTML">HTML</li>
+              <li class="skill" data-skill="CSS">CSS</li>
+              <li class="skill" data-skill="JavaScript">JavaScript</li>
+              <li class="skill" data-skill="Git">Git</li>
+              <li class="skill" data-skill="MS Excel">MS Excel</li>
+            </ul>
+            <div class="missing-note" id="missing-note" aria-live="polite" aria-atomic="true">
+              <svg class="red-underline" viewBox="0 0 120 20" aria-hidden="true"><path d="M0 15 Q60 5 120 15" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+              <span id="missing-text">Missing: SQL, REST APIs</span>
+            </div>
+            <p class="demo-disclaimer">Simplified demo. It doesn&rsquo;t read your file.</p>
+          </div>
+          <div class="job-toggle" role="group" aria-label="Choose sample job">
+            <button class="job-btn" role="switch" aria-pressed="true" aria-label="Python intern: Python, SQL, Git, REST APIs" data-job="python">Python intern</button>
+            <button class="job-btn" role="switch" aria-pressed="false" aria-label="Front-end intern: HTML, CSS, JavaScript, React, Git" data-job="frontend">Front-end intern</button>
+          </div>
+          <p class="demo-meta" id="demo-meta">Matched <span id="matched-count">2</span> of <span id="total-count">4</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="how-it-works" aria-labelledby="hiw-title">
+      <div class="section-inner">
+        <h2 id="hiw-title">How it works</h2>
+        <ol class="steps" role="list">
+          <li class="step">
+            <span class="step-number" aria-hidden="true">1</span>
+            <div class="step-content">
+              <h3>Upload your resume</h3>
+              <p>Pick a PDF file (up to 10&nbsp;MB) or paste the text directly.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-number" aria-hidden="true">2</span>
+            <div class="step-content">
+              <h3>Paste the job description</h3>
+              <p>Copy the full JD text into the box. No formatting needed.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step-number" aria-hidden="true">3</span>
+            <div class="step-content">
+              <h3>Read your report</h3>
+              <p>Get a match score out of 100, the skills you&rsquo;re missing, and before/after rewrite tips for your existing bullet points.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="what-you-get" class="what-you-get" aria-labelledby="wyg-title">
+      <div class="section-inner">
+        <h2 id="wyg-title">What you get</h2>
+        <div class="sample-report" role="img" aria-label="Sample report showing score, missing skills, and a rewrite example">
+          <div class="report-header">
+            <span class="report-score" aria-label="Sample match score">87</span>
+            <span class="report-label">Sample score</span>
+          </div>
+          <div class="report-body">
+            <div class="report-section">
+              <h3>Missing skills</h3>
+              <ul class="missing-skills" role="list">
+                <li>AWS</li>
+                <li>Redis</li>
+              </ul>
+            </div>
+            <div class="report-section">
+              <h3>Rewrite example</h3>
+              <div class="rewrite">
+                <div class="rewrite-before">
+                  <span class="rewrite-label">Before</span>
+                  <p>&ldquo;Worked on a website project.&rdquo;</p>
+                </div>
+                <div class="rewrite-after">
+                  <span class="rewrite-label">After</span>
+                  <p>&ldquo;Built responsive pages for a travel booking website using HTML, CSS and JavaScript.&rdquo;</p>
+                </div>
+                <p class="rewrite-note">The project details were already known. The rewrite only clarifies what you already did.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="honest-limits" class="honest-limits" aria-labelledby="hl-title">
+      <div class="section-inner">
+        <h2 id="hl-title">Honest limits</h2>
+        <ul class="limits-list" role="list">
+          <li>The score is a guide, not a hiring decision.</li>
+          <li>It cannot guarantee passing any employer&rsquo;s ATS.</li>
+          <li>Only add skills you really have.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="privacy" class="privacy" aria-labelledby="privacy-title">
+      <div class="section-inner">
+        <h2 id="privacy-title">Privacy</h2>
+        <p>Your resume is not saved by this app. Its text may be sent to an AI service to create the results.</p>
+        <!-- Verify against the real app before publishing. -->
+      </div>
+    </section>
+
+    <section id="faq" class="faq" aria-labelledby="faq-title">
+      <div class="section-inner">
+        <h2 id="faq-title">FAQ</h2>
+        <dl class="faq-list">
+          <div class="faq-item">
+            <dt><details><summary>Which file type can I upload?</summary><p>PDF only (up to 10&nbsp;MB). You can also paste plain text.</p></details></dt>
+          </div>
+          <div class="faq-item">
+            <dt><details><summary>Is the score exact?</summary><p>No. It&rsquo;s an estimate based on keyword matching and semantic similarity. Different employers use different ATS systems.</p></details></dt>
+          </div>
+          <div class="faq-item">
+            <dt><details><summary>Do you store my resume?</summary><p>No. The app processes your text in memory and does not save it to any database or file.</p></details></dt>
+          </div>
+          <div class="faq-item">
+            <dt><details><summary>Can I use this for any job?</summary><p>Yes. Paste any job description and your resume to see the match.</p></details></dt>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="final-cta" aria-labelledby="final-cta-title">
+      <div class="section-inner">
+        <h2 id="final-cta-title">Ready to see your match?</h2>
+        <button class="cta cta-final" id="final-cta" disabled>App URL not configured</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>&copy; <span id="year"></span> Resume + Job Match Analyzer. Not affiliated with any ATS vendor.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

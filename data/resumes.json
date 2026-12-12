@@ -1,0 +1,14 @@
+{
+  "R1": {
+    "name": "Alex Rivera",
+    "text": "Alex Rivera\nEmail: alex.rivera@example.com | Phone: +1-555-010-1234 | GitHub: https://github.com/alexrivera-dev\n\nSummary\nComputer Science graduate focused on backend web development, APIs, and relational databases.\n\nSkills\nLanguages: Python, SQL, Bash, HTML, CSS\nFrameworks & Tools: FastAPI, Django, PostgreSQL, Docker, Git, GitHub, pytest, Linux, REST API\n\nProjects\nTask Tracker API (Python, FastAPI, PostgreSQL, Docker)\n- Built a REST API with JWT authentication and CRUD endpoints backed by PostgreSQL.\n- Wrote 35 unit and integration tests using pytest and containerized the service with Docker.\n\nCampus Library Portal (Django, SQL, HTML, CSS)\n- Developed book search and borrowing workflows using Django and SQLite/PostgreSQL.\n- Managed source code with Git and deployed on a Linux VM.\n\nEducation\nB.S. in Computer Science, State University (2025)"
+  },
+  "R2": {
+    "name": "Priya Nair",
+    "text": "Priya Nair\nEmail: priya.nair@example.org | Phone: 555-019-4821 | LinkedIn: https://linkedin.com/in/priyanair-data\n\nObjective\nStatistics and Data Science graduate seeking an entry-level data analyst role.\n\nTechnical Skills\nData & Analytics: Python, SQL, Pandas, NumPy, Matplotlib, Seaborn, Power BI, Excel, Statistics, Data Visualization\nMachine Learning & Tools: scikit-learn, Git, MySQL\n\nProjects\nRetail Sales Dashboard (SQL, Excel, Power BI)\n- Queried 120k sales records with SQL and built an interactive Power BI dashboard tracking regional KPIs.\n- Automated monthly reporting templates in Excel using pivot tables.\n\nCustomer Churn Analysis (Python, Pandas, NumPy, Matplotlib, scikit-learn)\n- Cleaned customer usage logs using Pandas and NumPy, and visualized churn drivers with Matplotlib and Seaborn.\n- Evaluated baseline classification models in scikit-learn.\n\nEducation\nB.Sc. in Statistics, Metro College (2025)"
+  },
+  "R3": {
+    "name": "Jordan Lee",
+    "text": "Jordan Lee\nEmail: jordan.lee@example.net | Phone: (555) 014-7789 | Portfolio: https://jordanlee.example.dev\n\nProfile\nFrontend-focused software engineering graduate with internship experience building responsive React web apps.\n\nSkills\nFrontend: JavaScript, TypeScript, React, Next.js, HTML, CSS, Tailwind CSS\nBackend & Testing: Node.js, Express, REST API, Jest, Git, GitHub, Figma\n\nExperience\nFrontend Intern, BrightApps Studio (Jun 2025 - Sep 2025)\n- Built reusable UI components in React and TypeScript styled with Tailwind CSS.\n- Translated Figma mockups into responsive Next.js pages and integrated REST API endpoints.\n- Added component unit tests using Jest and collaborated via Git and GitHub pull requests.\n\nProjects\nStudyGroup Finder (Node.js, Express, React, PostgreSQL)\n- Created a full-stack web app with an Express backend and React frontend.\n\nEducation\nB.Tech in Information Technology, Harbor Institute (2025)"
+  }
+}
