@@ -18,7 +18,7 @@ Then open `http://localhost:8080` (or the file:// URL).
 Edit `script.js` and set your deployed Streamlit URL:
 
 ```js
-const APP_URL = "https://your-app.streamlit.app";  // ← put your URL here
+const APP_URL = "https://rajukavi2005-resume-checker-app-9n8o20.streamlit.app/";
 ```
 
 - **Empty (`""`)**: All CTA buttons are disabled and say "App URL not configured".

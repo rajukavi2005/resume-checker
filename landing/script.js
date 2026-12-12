@@ -3,8 +3,8 @@
    ============================================================ */
 
 // ---- CONFIG ----
-// Set your deployed Streamlit URL here. Empty = CTA buttons disabled.
-const APP_URL = "";
+// Deployed Streamlit app.
+const APP_URL = "https://rajukavi2005-resume-checker-app-9n8o20.streamlit.app/";
 
 // ---- DEMO DATA ----
 const CANDIDATE_SKILLS = [
